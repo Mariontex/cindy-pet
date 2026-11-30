@@ -30,6 +30,13 @@ curl http://127.0.0.1:47831/ping
 ## 素材
 `assets/`：6 个姿势 + 4 帧行走（透明 PNG）；原图在 `raw/`，切图脚本 `tools_slice.py`。
 
+## 界面语言 / Idioma
+默认简体中文，可选 Español（西班牙语）。桌面版：设置 →「界面语言 / Idioma」，或托盘 / 右键菜单 →「语言 / Idioma」；选“跟随系统”时，系统语言为西班牙语才用 Español，其余仍是中文。Cindy 插件跟随 Cindy 自己的界面语言。
+
+La interfaz está en chino simplificado por defecto y se puede pasar a español: en la app de escritorio, Ajustes → «界面语言 / Idioma» o el menú de la bandeja / clic derecho → «语言 / Idioma». El plugin de Cindy sigue el idioma de la interfaz de Cindy.
+
+翻译词典以中文原文为键（`locales/es.json`、`plugin/i18n/es.json`，插件清单的译文在 `plugin/locales/es.json`），缺少译文时自动显示中文；新增语言只需再加一份词典并在 `i18n.js` 的 `LANGS` 里登记。
+
 ## v0.2 新增
 - **跟随 Cindy**：右键 → 跟随 Cindy。桌宠在托盘待命，Cindy.exe 运行时自动出现，Cindy 退出后自动隐藏。建议同时勾选“开机自动启动”。
 - **系统链接** `cindy-pet://show`、`hide`、`panel/mood`、`say?text=你好`（安装版会注册）。
